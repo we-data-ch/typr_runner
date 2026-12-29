@@ -1,0 +1,4 @@
+# The TypR compiler is never bundled: the package uses the one installed on the system
+inst/bin/
+*.tar.gz
+*.Rcheck/
